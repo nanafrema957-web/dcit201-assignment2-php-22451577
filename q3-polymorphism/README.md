@@ -1,8 +1,8 @@
 # Question 3 – Polymorphism (Checkout Payment Methods)
 
-// Name: Nana Abena Frema Agyemang
-// Student ID: 22451577
-// Question: 3 - Polymorphism
+**Name:** Nana Abena Frema Agyemang  
+**Student ID:** 22451577  
+**Course:** DCIT 201
 
 ## Description
 
